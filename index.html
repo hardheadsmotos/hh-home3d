@@ -16,12 +16,12 @@ h1,h2,h3{margin:0;font-family:Oswald,sans-serif;font-weight:500;text-transform:u
 h1{font-size:clamp(44px,8vw,120px)}h2{font-size:clamp(34px,5vw,72px)}h3{font-size:clamp(24px,2.4vw,34px)}
 nav{position:absolute;top:0;left:0;right:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 5vw}
 nav .logo img{height:40px;width:auto}
-nav .l{display:flex;flex-wrap:wrap;gap:26px;font:500 16px Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+nav .l{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:22px;font:500 16px Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 nav .l a{padding-bottom:3px;border-bottom:2px solid transparent}nav .l a:hover{border-color:#fff}
 .btn{display:inline-block;padding:16px 34px;background:#fff;color:#000;border-radius:6px;font:500 20px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em;transition:.25s}
 .btn:hover{background:#fe025b;color:#fff}
 .btn.o{background:transparent;color:#fff;border:2px solid #fff}.btn.o:hover{background:#fff;color:#000}
-.hero{position:relative;min-height:640px;display:flex;align-items:flex-end;padding:0 5vw 90px;background:#000 center/cover no-repeat;background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url(f1.jpg)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:0 5vw 110px;background:#000 center/cover no-repeat;background-image:linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.55)),url(f1.jpg)}
 .hero h1 span{color:#fe025b}
 .hero p{font:400 20px/1.6 Roboto,sans-serif;max-width:520px;margin:22px 0 34px;color:#eee}
 .cut{position:relative;height:90px;margin-top:-90px;background:#000;clip-path:polygon(0 100%,100% 100%,100% 0,50% 100%,0 0);z-index:2}
@@ -68,6 +68,8 @@ nav .l a{padding-bottom:3px;border-bottom:2px solid transparent}nav .l a:hover{b
 </head>
 <body>
 <header class="hero">
+<nav><a class="logo" href="https://hardheadsmotos.com/" target="_top" aria-label="Hardheads Motostudio"><img src="hh-logo-white.png" alt="Hardheads Motostudio"></a>
+<div class="l"><a href="https://hardheadsmotos.com/" target="_top">Inicio</a><a href="https://hardheadsmotos.com/productos/" target="_top">Productos</a><a href="https://hardheadsmotos.com/servicios/" target="_top">Servicios</a><a href="https://hardheadsmotos.com/blog/" target="_top">Blog</a><a href="https://tienda.hardheadsmotos.com/" target="_top">Tienda</a><a href="https://hardheadsmotos.com/bsa/" target="_top">BSA</a><a href="https://hardheadsmotos.com/clasificados/" target="_top">Clasificados</a><a href="https://hardheadsmotos.com/nosotros/" target="_top">Nosotros</a><a href="https://hardheadsmotos.com/contacto/" target="_top">Contacto</a></div></nav>
 <div><h1>No hacemos motos para todos.<br><span>Hacemos la tuya.</span></h1>
 <p>Restauración, personalización y diseño de motos en la Condesa, CDMX.</p>
 <a class="btn" href="#contacto">Cotiza tu proyecto</a></div>
